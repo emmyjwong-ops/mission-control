@@ -24,6 +24,7 @@ import {
   Users,
   Users2,
   BarChart3,
+  Kanban,
   Menu,
   X,
   ShieldCheck,
@@ -71,6 +72,7 @@ const defaultNavItems: NavItem[] = [
   { section: "sessions", label: "Sessions", icon: MessageSquare, href: "/sessions" },
   // ── Work ──
   { group: "Work", section: "tasks", label: "Tasks", icon: ListChecks, href: "/tasks" },
+  { section: "projects", label: "Projects", icon: Kanban, href: "/projects" },
   ...(!isAgentbayHosting ? [{ section: "calendar", label: "Calendar", icon: Calendar, href: "/calendar", beta: true } as NavItem] : []),
   ...(!isAgentbayHosting ? [{ section: "integrations", label: "Integrations", icon: Puzzle, href: "/integrations", beta: true } as NavItem] : []),
   { section: "cron", label: "Cron Jobs", icon: Clock, href: "/cron" },
@@ -166,6 +168,7 @@ function deriveSectionFromPath(pathname: string): string | null {
     "chat",
     "agents",
     "tasks",
+    "projects",
     "calendar",
     "integrations",
     "sessions",
