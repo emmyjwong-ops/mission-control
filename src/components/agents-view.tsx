@@ -281,7 +281,7 @@ function AgentNodeComponent({ data }: NodeProps) {
     <div
       onClick={() => d.onClick()}
       className={cn(
-        "cursor-pointer rounded-xl border p-3 transition-all min-w-44 max-w-52",
+        "cursor-pointer rounded-xl border p-4 transition-all min-w-48 max-w-64",
         selected
           ? "border-[var(--accent-brand-border)] bg-[var(--accent-brand-subtle)] shadow-lg shadow-[var(--accent-brand-ring)]"
           : "border-foreground/10 bg-card hover:border-[var(--accent-brand-border)]"

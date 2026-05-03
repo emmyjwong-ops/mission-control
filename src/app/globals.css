@@ -58,7 +58,7 @@
   --radius: 0.5rem;
 
   /* Core backgrounds */
-  --background: #fafaf9;
+  --background: #f7f3ee;
   --foreground: #1c1917;
   --card: #ffffff;
   --card-foreground: #1c1917;
@@ -66,11 +66,11 @@
   --popover-foreground: #1c1917;
   --primary: #1c1917;
   --primary-foreground: #fafaf9;
-  --secondary: #f5f5f4;
+  --secondary: #efeae2;
   --secondary-foreground: #1c1917;
-  --muted: #f5f5f4;
-  --muted-foreground: #78716c;
-  --accent: #f5f5f4;
+  --muted: #f0ebe5;
+  --muted-foreground: #7a6b5e;
+  --accent: #dce8ed;
   --accent-foreground: #1c1917;
   --destructive: #dc2626;
 
@@ -81,10 +81,10 @@
 
   /* Charts */
   --chart-1: #0f766e;
-  --chart-2: #10b981;
-  --chart-3: #f59e0b;
-  --chart-4: #0284c7;
-  --chart-5: #dc2626;
+  --chart-2: #4a9daa;
+  --chart-3: #c4a06a;
+  --chart-4: #2c7a99;
+  --chart-5: #8faba8;
   --chart-grid: rgba(0, 0, 0, 0.06);
   --chart-tick: rgba(0, 0, 0, 0.55);
   --chart-tick-muted: rgba(0, 0, 0, 0.40);
@@ -92,13 +92,13 @@
   --chart-muted: #a3a3a3;
 
   /* Sidebar */
-  --sidebar: #fafaf9;
+  --sidebar: #f2ede7;
   --sidebar-foreground: #1c1917;
   --sidebar-primary: #1c1917;
-  --sidebar-primary-foreground: #fafaf9;
-  --sidebar-accent: #f5f5f4;
+  --sidebar-primary-foreground: #f7f3ee;
+  --sidebar-accent: #e5ded5;
   --sidebar-accent-foreground: #1c1917;
-  --sidebar-border: #e7e5e4;
+  --sidebar-border: #ddd5cb;
   --sidebar-ring: rgba(120, 113, 108, 0.18);
 
   /* Semantic surface tokens */
@@ -157,12 +157,12 @@
   --legacy-accent-shadow-10: color-mix(in srgb, var(--foreground) 10%, transparent);
   --legacy-accent-shadow-20: color-mix(in srgb, var(--foreground) 18%, transparent);
 
-  /* Copper accent tokens */
-  --accent-brand: #10b981;
-  --accent-brand-subtle: rgba(16, 185, 129, 0.08);
-  --accent-brand-border: rgba(16, 185, 129, 0.26);
-  --accent-brand-ring: rgba(16, 185, 129, 0.24);
-  --accent-brand-text: #047857;
+  /* Ocean accent tokens — skärgårdstema */
+  --accent-brand: #0b6e8c;
+  --accent-brand-subtle: rgba(11, 110, 140, 0.08);
+  --accent-brand-border: rgba(11, 110, 140, 0.26);
+  --accent-brand-ring: rgba(11, 110, 140, 0.24);
+  --accent-brand-text: #08546c;
   --accent-brand-on: #ffffff;
 
   /* Background wash */
@@ -238,12 +238,12 @@
   --text-quaternary: #7a8591;
   --text-placeholder: #69737e;
 
-  /* Copper accent tokens — dark */
-  --accent-brand: #34d399;
-  --accent-brand-subtle: rgba(52, 211, 153, 0.13);
-  --accent-brand-border: rgba(52, 211, 153, 0.24);
-  --accent-brand-ring: rgba(52, 211, 153, 0.24);
-  --accent-brand-text: #6ee7b7;
+  /* Ocean accent tokens — dark */
+  --accent-brand: #38bdf8;
+  --accent-brand-subtle: rgba(56, 189, 248, 0.13);
+  --accent-brand-border: rgba(56, 189, 248, 0.24);
+  --accent-brand-ring: rgba(56, 189, 248, 0.24);
+  --accent-brand-text: #7dd3fc;
   --accent-brand-on: #101214;
 
   /* Legacy accent remap — dark */
@@ -282,10 +282,10 @@
   --legacy-accent-shadow-10: rgba(52, 211, 153, 0.10);
   --legacy-accent-shadow-20: rgba(52, 211, 153, 0.18);
 
-  /* Background wash — dark */
+  /* Background wash — dark (hav) */
   --bg-wash:
-    radial-gradient(circle at top left, rgba(52, 211, 153, 0.06), transparent 26%),
-    radial-gradient(circle at top right, rgba(125, 211, 252, 0.045), transparent 22%);
+    radial-gradient(circle at top left, rgba(56, 189, 248, 0.07), transparent 26%),
+    radial-gradient(circle at top right, rgba(125, 211, 252, 0.05), transparent 22%);
 
   /* Surface system — dark */
   --glass-bg: #171a1d;
