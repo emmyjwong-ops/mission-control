@@ -556,6 +556,9 @@ export function Sidebar() {
                       </span>
                     )}
                   </div>
+                  <p className="mt-0.5 text-[11px] text-stone-400 dark:text-[#69737e]">
+                    🌊 <span className="font-medium text-[var(--accent-brand-text)]">Emmy & Daniel</span> · founders
+                  </p>
                 </div>
               </div>
             </div>
